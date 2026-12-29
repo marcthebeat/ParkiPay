@@ -1,0 +1,16 @@
+export default {
+  index: 'Overview',
+  'how-it-works': 'How it works',
+  setup: 'Setup',
+  'iphone-shortcut': 'iPhone shortcut',
+  configuration: 'Configuration',
+  'payment-script': 'Payment script',
+  alerts: 'Alerts',
+  api: 'API and phone pages',
+  data: 'Data and statuses',
+  failures: 'Failure modes',
+  security: 'Security',
+  operations: 'Running it',
+  development: 'Development',
+  decisions: 'Decisions',
+};

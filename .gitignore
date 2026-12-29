@@ -1,0 +1,10 @@
+node_modules/
+.next/
+.env*
+!.env.example
+data/
+next-env.d.ts
+*.tsbuildinfo
+docs/public/_pagefind/
+.vercel/
+recon/

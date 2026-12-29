@@ -1,0 +1,29 @@
+app = "parkipay"
+primary_region = "lhr"
+# Long enough for a running purchase, including bank approval, to finish before a deploy replaces it.
+kill_signal = "SIGTERM"
+kill_timeout = "300s"
+
+[build]
+
+[mounts]
+  source = "data"
+  destination = "/data"
+
+[http_service]
+  internal_port = 8080
+  force_https = true
+  # The watchdog runs inside this process, so the machine must never sleep.
+  auto_stop_machines = "off"
+  auto_start_machines = true
+  min_machines_running = 1
+
+  [[http_service.checks]]
+    path = "/healthz"
+    interval = "30s"
+    timeout = "5s"
+    grace_period = "20s"
+
+[[vm]]
+  size = "shared-cpu-1x"
+  memory = "1gb"
